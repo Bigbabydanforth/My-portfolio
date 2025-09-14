@@ -1,0 +1,395 @@
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+
+}
+
+body {
+    margin: 0;
+    background-color:#1a1a1a;
+    color: #e5e5e5;
+    font-family: "Poppins", sans-serif;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a:hover {
+color: #0077b6;
+}
+
+ul a {
+    text-decoration: none;
+    color: #e5e5e5;
+    transition: 0.3s;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.hero {
+    height: 75vh; 
+    width: 100%;  
+    background: url("back22.jpg") no-repeat center center;
+    background-size: cover;
+    position: relative;
+    margin-bottom: 30px;
+    padding-bottom: 0px;
+}
+
+.hero-texts {
+    padding-top: 20px;
+    padding-bottom: 0px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.h1-bold {
+    font-size: 2.5em;
+  padding-bottom: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+.tagline {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px; 
+    padding-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+  background-color: #0077b6;
+  color: #e5e5e5;
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #005f87; background: #005f87;
+  transform: scale(1.05);
+}
+
+.About-me {
+background-color: #222222;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.profile-pic {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    width: 50%;
+    height: 350px;
+    margin-left: 25%;
+    padding-right: 20px;
+    border-radius: 50px;
+    object-fit: cover;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    padding: 20px;
+    border: #005f87 5px solid;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+.skills {
+  background-color: #2a2a2a;
+}
+.my-skills {
+    text-align: left;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+.skills-intro {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px; 
+    padding-bottom: 20px;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 30px;
+  background-color: ;
+  text-align: center;
+  margin: 50px 20px;
+}
+
+
+.skill *{
+    height:150px;
+    width: 150px;
+}
+
+h2 {
+    text-align: left;
+    margin-top: 50px;
+    margin-left: 30px;
+    padding-top: 20px;
+}
+
+.projects {
+  background-color: #333333;
+
+}
+
+.projects-intro {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px; 
+    padding-bottom: 20px;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    background-color: ;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.projects-container .project {
+    border: #005f87 3px solid;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+     background: #1a1a1a;
+     box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+     transition: 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.project > img {
+  width: 95%;
+  padding-left: 5px;
+  padding-right: 5px;
+  padding-top: 5px;
+  border-radius: 30px;
+  border-bottom: #005f87 5px solid;
+}
+
+.project-texts {
+  text-align: center;
+  width: 80%;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+
+
+.contact {
+  background-color: #3d3d3d; /* lighter grey for this section */
+  padding: 20px;
+  text-align: center;
+}
+
+.contact-subtitle {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  color: #cccccc;
+  text-align: center;
+}
+
+
+
+.footer {
+  background-color: #1a1a1a /* lighter grey for the cascade */
+  padding: 20px;
+  text-align: center;
+  color: #e5e5e5;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #e5e5e5;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #0077b6;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-socials a {
+  color: #e5e5e5;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-socials a:hover {
+  color: #0077b6;
+}
+
+.footer p {
+  font-size: 0.9rem;
+  margin: 0;
+  color: #cccccc;
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    display: block;
+    align-items: flex-start;
+  }
+  
+  .nav-links.active {
+    display: flex;
+    text-align: center;
+  }
+
+  .nav-links li {
+    margin: 15px 0;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+.hero {
+    height: 89vh; 
+    width: 100%; 
+}
+
+.tagline {
+    font-size: 0.9rem;
+    margin-bottom: 0px;
+    margin-left: 20px;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px; 
+    padding-bottom: 0px;
+}
+
+.profile-pic {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    width: 80%;
+    height: 350px;
+    margin-left: 12%;
+    padding-right: 20px;
+    border-radius: 50px;
+    object-fit: cover;
+    margin-top: 20px;
+}
+
+.about-text {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    padding: 20px;
+    border: #005f87 2px solid;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    margin-left: 25px;
+}
+}
+
+
+@media (max-width: 600px) {
+
+.about-container {
+  display: block;
+  align-items: center;
+}
+
+.profile-pic {
+    width: 80%;
+    height: 350px;
+    margin-left: 10%;
+    object-fit: cover;   
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    border: #005f87 5px solid;
+    width: 75%;
+    text-align: center;
+    margin-left: 10%;
+
+}
+
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.projects-container .project {
+    border: #005f87 3px solid;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+}
